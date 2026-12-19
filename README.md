@@ -1,153 +1,250 @@
-# `> Hello, World!` 👋
+\<!-- ═══════════════════════ HERO SECTION ═══════════════════════ -->
 
-\<h2 align="center">Swati Singh\</h2>
+\<div align="center">
 
-\<p align="center">
-&#x20; \<strong>Computer Science Undergraduate | Technology Enthusiast\</strong>
-\</p>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:101B3D,100:00D9FF&height=220&section=header&text=SWATI%20SINGH&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=COMPUTER%20SCIENCE%20%7C%20TECHNOLOGY%20%7C%20INNOVATION&descAlignY=60&descSize=13&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,40:101B3D,100:00D9FF\&height=220\&section=header\&text=SWATI%20SINGH\&fontSize=58\&fontColor=FFFFFF\&fontAlignY=38\&desc=COMPUTER%20SCIENCE%20%7C%20TECHNOLOGY%20%7C%20INNOVATION\&descAlignY=60\&descSize=13\&animation=fadeIn)" width="100%" />
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Exploring+Technology+%26+Innovation;Building+Practical+Software+Solutions;Learning+Something+New+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Exploring+Technology+%26+Innovation;Building+Practical+Software+Solutions;Learning+Something+New+Every+Day)" alt="Typing SVG" />
-\</p>
+\<br/>
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=2800\&pause=900\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+World!+I)'m+Swati+%F0%9F%91%8B;Turning+ideas+into+working+projects.;Exploring+the+world+of+technology.;Build.+Break.+Learn.+Repeat." />
+
+\<br/>\<br/>
+
+\<a href="[https://github.com/swatisingh1706](https://github.com/swatisingh1706)">\<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=00D9FF)" />\</a>
+\<a href="[https://linkedin.com/in/swatisingh1706](https://linkedin.com/in/swatisingh1706)">\<img src="[https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=00D9FF)" />\</a>
+\<a href="mailto\:swati98207\@gmail.com">\<img src="[https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF](https://img.shields.io/badge/Email-0D1117?style=for-the-badge\&logo=gmail\&logoColor=00D9FF)" />\</a>
+
+\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=swatisingh1706&style=for-the-badge&color=101B3D&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=swatisingh1706\&style=for-the-badge\&color=101B3D\&label=PROFILE+VISITORS)" />
+
+\</div>
 
 ---
 
-### `01. About Me`
+\<!-- ═══════════════════════ ABOUT ═══════════════════════ -->
 
-```yaml
-name: Swati Singh
-education: B.Tech Computer Science & Engineering (AI & ML)
-university: K.R. Mangalam University
-year: Second Year
-interests:
-  - Software Development
-  - Cybersecurity
-  - AI-powered Applications
-  - Backend Systems & Databases
-currently: Exploring, building, and learning.
+\<h2 align="center">⟡ \&nbsp; WHO AM I? \&nbsp; ⟡\</h2>
+
+```python
+class Swati:
+    def __init__(self):
+        self.name = "Swati Singh"
+        self.education = "B.Tech CSE (AI & ML)"
+        self.university = "K.R. Mangalam University"
+        self.year = "Second Year"
+
+        self.interests = [
+            "Software Development",
+            "Cybersecurity",
+            "AI-powered Applications",
+            "Backend Systems",
+            "Database Management"
+        ]
+
+        self.mindset = "Curiosity > Comfort Zone"
+
+    def current_status(self):
+        return "Learning, experimenting & building."
+
+me = Swati()
+print(me.current_status())
 ```
 
-I'm a Computer Science undergraduate interested in exploring different areas of technology and building practical applications. I enjoy working on projects that solve real-world problems, experimenting with new technologies, and understanding how things work behind the scenes.
+I'm a Computer Science undergraduate who enjoys exploring technology beyond the classroom. From building web applications to experimenting with databases and exploring cybersecurity, I like understanding how things work and turning ideas into practical solutions.
 
-My interests span software development, cybersecurity, AI-powered applications, backend development, and database systems. I'm continuously learning and looking forward to building more meaningful projects.
-
----
-
-### `02. Tech Stack`
-
-**Languages**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />
-\</p>
-
-**Frameworks & Backend**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" />
-\</p>
-
-**Databases & Services**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)" />
-\</p>
-
-**Tools & Platforms**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-\</p>
+I don't believe in limiting curiosity to a single domain. There's always something new to explore, something better to build, and something more to learn.
 
 ---
 
-### `03. Featured Projects`
+\<!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
 
-#### 1. ShadowTrace
+\<h2 align="center">⟡ \&nbsp; MY TECH UNIVERSE \&nbsp; ⟡\</h2>
 
-**Digital Investigation & Evidence Management System**
+\<div align="center">
 
-A centralized platform designed to manage digital investigation cases, evidence records, devices, investigator activities, and chain-of-custody records.
+**`LANGUAGES`**
 
-- Investigation and case management
-- Evidence registry and device management
-- Role-based access for administrators and investigators
-- Chain-of-custody tracking
+\<img src="[https://skillicons.dev/icons?i=python,js,html,css&theme=dark](https://skillicons.dev/icons?i=python,js,html,css\&theme=dark)" />
 
-**Tech:** React, Node.js, Express.js, MongoDB
+\<br/>\<br/>
 
-[GitHub Repository](https://github.com/swatisingh1706/Digital-Investigation-Management-System) · [Live Demo](https://shadowtrace-system.onrender.com/)
+**`FRAMEWORKS & BACKEND`**
 
-#### 2. CampusFix
+\<img src="[https://skillicons.dev/icons?i=react,nodejs,express&theme=dark](https://skillicons.dev/icons?i=react,nodejs,express\&theme=dark)" />
 
-**Campus Issue Reporting & Tracking System**
+\<br/>\<br/>
 
-A web application that connects students and campus administration through a centralized issue reporting and tracking platform.
+**`DATABASES & SERVICES`**
 
-- Student issue reporting and status tracking
-- Admin dashboard and issue management
-- JWT-based authentication and role-based access
-- Dashboard analytics and CSV export
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,firebase&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb,firebase\&theme=dark)" />
 
-**Tech:** React, Node.js, Express.js, MongoDB
+\<br/>\<br/>
 
-[GitHub Repository](https://github.com/swatisingh1706/campusfix) · [Live Demo](https://campus-fix-ruddy.vercel.app/)
+**`TOOLS & PLATFORMS`**
 
-#### 3. Nakshatra
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel\&theme=dark)" />
 
-**Interactive Space Exploration Website**
-
-A cosmic-themed frontend project that explores planets, constellations, astronomical discoveries, and space facts through an interactive experience.
-
-- Animated space-themed interface
-- Interactive planet and constellation cards
-- Space facts generator
-- Responsive design and CSS animations
-
-**Tech:** HTML, CSS, JavaScript
-
-[GitHub Repository](https://github.com/swatisingh1706/Nakshatra) · [Live Demo](https://nakshatra-umber.vercel.app/)
+\</div>
 
 ---
 
-### `04. Certifications & Learning`
+\<!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
 
-- **Microsoft Azure Fundamentals (AZ-900)** — Microsoft
-- **Introduction to Cybersecurity** — Cisco Networking Academy
-- **Cyber Virtual Experience / Job Simulation** — Deloitte (Forage)
-
----
-
-### `05. GitHub Statistics`
+\<h2 align="center">⟡ \&nbsp; SELECTED WORKS \&nbsp; ⟡\</h2>
 
 \<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=swatisingh1706&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=swatisingh1706\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=swatisingh1706&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=swatisingh1706\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+\<i>A few things I've built, experimented with, and brought to life.\</i>
 \</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=swatisingh1706&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=swatisingh1706\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=swatisingh1706&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=swatisingh1706\&theme=tokyo-night\&hide_border=true)" alt="GitHub Contribution Graph" /> \</p>
+\<h3 align="center">🔎 ShadowTrace\</h3>
 
-\<p align="center">   \<strong>🏆 Maximum Contribution Streak: 20 Days\</strong> \</p>
+\<p align="center">
+\<strong>Digital Investigation & Evidence Management\</strong>
+\</p>
+
+\<p align="center">
+A centralized digital investigation platform designed to manage cases, evidence, devices, investigators, and chain-of-custody records.
+\</p>
+
+\<p align="center">
+\<img src="[https://img.shields.io/badge/React-00D9FF?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-00D9FF?style=flat-square\&logo=react\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/Node.js-101B3D?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-101B3D?style=flat-square\&logo=nodedotjs\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Express-101B3D?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express-101B3D?style=flat-square\&logo=express\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/MongoDB-101B3D?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-101B3D?style=flat-square\&logo=mongodb\&logoColor=white)" />
+\</p>
+
+\<p align="center">
+\<a href="[https://github.com/swatisingh1706/Digital-Investigation-Management-System](https://github.com/swatisingh1706/Digital-Investigation-Management-System)">\<strong>⌘ SOURCE CODE\</strong>\</a>
+\&nbsp; • \&nbsp;
+\<a href="[https://shadowtrace-system.onrender.com/](https://shadowtrace-system.onrender.com/)">\<strong>↗ LIVE DEMO\</strong>\</a>
+\</p>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3 align="center">🏫 CampusFix\</h3>
+
+\<p align="center">
+\<strong>Campus Issue Reporting & Tracking\</strong>
+\</p>
+
+\<p align="center">
+A campus-focused platform connecting students and administration through issue reporting, tracking, and centralized management.
+\</p>
+
+\<p align="center">
+\<img src="[https://img.shields.io/badge/React-00D9FF?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-00D9FF?style=flat-square\&logo=react\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/Node.js-101B3D?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-101B3D?style=flat-square\&logo=nodedotjs\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Express-101B3D?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express-101B3D?style=flat-square\&logo=express\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/MongoDB-101B3D?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-101B3D?style=flat-square\&logo=mongodb\&logoColor=white)" />
+\</p>
+
+\<p align="center">
+\<a href="[https://github.com/swatisingh1706/campusfix](https://github.com/swatisingh1706/campusfix)">\<strong>⌘ SOURCE CODE\</strong>\</a>
+\&nbsp; • \&nbsp;
+\<a href="[https://campus-fix-ruddy.vercel.app/](https://campus-fix-ruddy.vercel.app/)">\<strong>↗ LIVE DEMO\</strong>\</a>
+\</p>
+
+\</td>
+\</tr>
+\<tr>
+\<td colspan="2" valign="top">
+
+\<h3 align="center">🌌 Nakshatra\</h3>
+
+\<p align="center">
+\<strong>An Interactive Space Exploration Experience\</strong>
+\</p>
+
+\<p align="center">
+A cosmic-themed frontend experience exploring planets, constellations, and fascinating facts about the universe through an interactive interface.
+\</p>
+
+\<p align="center">
+\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />
+\</p>
+
+\<p align="center">
+\<a href="[https://github.com/swatisingh1706/Nakshatra](https://github.com/swatisingh1706/Nakshatra)">\<strong>⌘ SOURCE CODE\</strong>\</a>
+\&nbsp; • \&nbsp;
+\<a href="[https://nakshatra-umber.vercel.app/](https://nakshatra-umber.vercel.app/)">\<strong>↗ LIVE DEMO\</strong>\</a>
+\</p>
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-### `06. Connect With Me`
+\<!-- ═══════════════════════ CERTIFICATIONS ═══════════════════════ -->
 
-\<p align="center">   \<a href="[https://github.com/swatisingh1706](https://github.com/swatisingh1706)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://linkedin.com/in/swatisingh1706](https://linkedin.com/in/swatisingh1706)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:swati98207\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+\<h2 align="center">⟡ \&nbsp; LEARNING & CREDENTIALS \&nbsp; ⟡\</h2>
 
-\<p align="center">   \<i>"Stay curious. Keep building. Never stop learning."\</i> \</p>
+\<div align="center">
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0077B6&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:0D1117,100:0077B6\&height=3\&section=footer)" width="100%" /> \</p>
+| Certification / Experience                |         Platform         |
+| :---------------------------------------- | :----------------------: |
+| Azure Fundamentals (AZ-900)               |         Microsoft        |
+| Introduction to Cybersecurity             | Cisco Networking Academy |
+| Cyber Virtual Experience / Job Simulation |     Deloitte · Forage    |
+
+\</div>
+
+---
+
+\<!-- ═══════════════════════ GITHUB METRICS ═══════════════════════ -->
+
+\<h2 align="center">⟡ \&nbsp; GITHUB COMMAND CENTER \&nbsp; ⟡\</h2>
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=swatisingh1706&show_icons=true&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=8A7CFF&text_color=CBD5E1&ring_color=00D9FF](https://github-readme-stats.vercel.app/api?username=swatisingh1706\&show_icons=true\&hide_border=true\&bg_color=050816\&title_color=00D9FF\&icon_color=8A7CFF\&text_color=CBD5E1\&ring_color=00D9FF)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=swatisingh1706&layout=compact&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=swatisingh1706\&layout=compact\&hide_border=true\&bg_color=050816\&title_color=00D9FF\&text_color=CBD5E1)" />
+
+\<br/>\<br/>
+
+\<img width="75%" src="[https://github-readme-streak-stats.herokuapp.com/?user=swatisingh1706&hide_border=true&background=050816&stroke=253858&ring=00D9FF&fire=8A7CFF&currStreakLabel=00D9FF&sideLabels=CBD5E1&dates=8492A6&currStreakNum=FFFFFF&sideNums=FFFFFF](https://github-readme-streak-stats.herokuapp.com/?user=swatisingh1706\&hide_border=true\&background=050816\&stroke=253858\&ring=00D9FF\&fire=8A7CFF\&currStreakLabel=00D9FF\&sideLabels=CBD5E1\&dates=8492A6\&currStreakNum=FFFFFF\&sideNums=FFFFFF)" />
+
+\<br/>\<br/>
+
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=swatisingh1706&bg_color=050816&color=00D9FF&line=8A7CFF&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=swatisingh1706\&bg_color=050816\&color=00D9FF\&line=8A7CFF\&point=FFFFFF\&area=true\&hide_border=true)" />
+
+\<br/>
+
+\<img src="[https://img.shields.io/badge/Personal%20Best-20%20Day%20Contribution%20Streak-101B3D?style=for-the-badge&logo=github&logoColor=00D9FF](https://img.shields.io/badge/Personal%20Best-20%20Day%20Contribution%20Streak-101B3D?style=for-the-badge\&logo=github\&logoColor=00D9FF)" />
+
+\</div>
+
+---
+
+\<!-- ═══════════════════════ CONNECT ═══════════════════════ -->
+
+\<h2 align="center">⟡ \&nbsp; ESTABLISH CONNECTION \&nbsp; ⟡\</h2>
+
+\<p align="center">
+Have an interesting idea, a project to discuss, or just want to connect?
+\<br/>
+Feel free to reach out!
+\</p>
+
+\<div align="center">
+
+\<a href="[https://github.com/swatisingh1706](https://github.com/swatisingh1706)"> \<img src="[https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00D9FF](https://img.shields.io/badge/GitHub-050816?style=for-the-badge\&logo=github\&logoColor=00D9FF)" /> \</a> \<a href="[https://linkedin.com/in/swatisingh1706](https://linkedin.com/in/swatisingh1706)"> \<img src="[https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=00D9FF](https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge\&logo=linkedin\&logoColor=00D9FF)" /> \</a> \<a href="mailto\:swati98207\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-050816?style=for-the-badge&logo=gmail&logoColor=00D9FF](https://img.shields.io/badge/Email-050816?style=for-the-badge\&logo=gmail\&logoColor=00D9FF)" /> \</a>
+
+\<br/>\<br/>
+
+```bash
+$ echo "Thanks for visiting my profile!"
+> Connection established. Have a great day.
+```
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:101B3D,100:050816&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,50:101B3D,100:050816\&height=120\&section=footer)" width="100%" />
+
+\</div>
